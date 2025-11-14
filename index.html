@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<canvas id="myCanvas" width="500" height="500" style="border:1px solid #000000;" onclick="Crtaj()">
+Your browser does not support the HTML canvas tag.
+</canvas>
+<button onclick="Boja()" style="background-color: royalblue;">Plavo</button>
+<script>
+var canvasSetup = document.getElementById("myCanvas");
+var ctx = canvasSetup.getContext("2d");
+function Crtaj(){
+elemLeft= myCanvas.offsetLeft + myCanvas.clientLeft;
+elemTop= myCanvas.offsetTop + myCanvas.clientTop;
+var x=event.pageX-elemLeft;
+var y= event.pageY-elemTop;
+ctx.beginPath();
+ctx.arc(x, y, 20, 0, 15 * Math.PI);
+ctx.fill();
+}
+function Boja(){
+	ctx.beginPath();
+	ctx.fillStyle = "blue";
+
+}
+
+</script>
+</body>
+</html>
